@@ -1,0 +1,23 @@
+[project]
+name = "lightning-autoencoder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "okazaki", email = "s261193w@st.go.tuat.ac.jp" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "lightning>=2.6.6",
+    "numpy<2",
+    "pytest>=9.2.0",
+    "torch==2.2.2",
+    "torchvision==0.17.2",
+]
+
+[project.scripts]
+lightning-autoencoder = "lightning_autoencoder:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
